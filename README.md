@@ -20,3 +20,9 @@ envía las notificaciones con **Firebase Admin SDK**, usando credenciales montad
 ./mvnw spring-boot:run
 curl localhost:8080/api/info
 ```
+
+### Ejecutar con argumentos
+
+```bash
+APP_MENSAJE="hola desde terminal" APP_ENTORNO="dev" ./mvnw spring-boot:run
+```
