@@ -26,3 +26,11 @@ curl localhost:8080/api/info
 ```bash
 APP_MENSAJE="hola desde terminal" APP_ENTORNO="dev" ./mvnw spring-boot:run
 ```
+
+## 2. Construir la imagen Docker
+
+```bash
+docker build -t laboratorio-kubernetes:0.0.1 .
+docker run --rm -p 8080:8080 -e APP_MENSAJE="Hola Docker" laboratorio-kubernetes:0.0.1
+curl localhost:8080/api/info
+```
